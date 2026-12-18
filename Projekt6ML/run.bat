@@ -1,0 +1,1 @@
+..\mingw64\bin\g++ main.cpp Game.cpp -o sfml-app -I"..\SFML-3.1.0\include" -L"..\SFML-3.1.0\lib" -lsfml-graphics -lsfml-window -lsfml-system
